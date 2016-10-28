@@ -1,18 +1,18 @@
 ### 1 Install Pre-Requisites
 
-**Composer**
+* **Composer**
 https://getcomposer.org/download/
 
-**PHP**
+* **PHP**
 http://php.net/releases/7_0_0.php
 
-**PHP Connector for SQL Server**
+* **PHP Connector for SQL Server**
 https://blogs.msdn.microsoft.com/sqlphp/2016/10/10/getting-started-with-php-7-sql-server-and-azure-sql-database-on-linux-ubuntu-with-apache/
 
-**Apache**
+* **Apache**
 https://help.ubuntu.com/lts/serverguide/httpd.html
 
-**Mcrypt and mbstring**
+* **Mcrypt and mbstring**
 http://php.net/manual/en/mcrypt.setup.php
 
 ### 2 Clone the repository
