@@ -44,8 +44,9 @@ Edit your database.php with your database information
 Then run the database migration
 
     php artisan migrate
+    chmod 777 -R storage
 
-### 6 Run
+### 5 Run
 
     php artisan serve
 
