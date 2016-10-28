@@ -32,20 +32,14 @@ On the project root there is a requirements.pip file. Make sure you install all 
 
 Edit your database.php with your database information
 
-    DATABASES = {
-        'default': {
-             'ENGINE': 'sql_server.pyodbc',
-             'NAME': 'django',
-             'USER': 'sa',
-             'PASSWORD': 'sqlpassdemo',
-             'HOST': '10.211.55.27',
-             'PORT': '1433',
-
-             'OPTIONS': {
-                  'driver': 'ODBC Driver 13 for SQL Server',
-             },
-         },
-    }
+    'sqlsrv' => [
+			'driver'   => 'sqlsrv',
+			'host'     => '10.211.55.27',
+			'database' => env('DB_DATABASE', 'laravel'),
+			'username' => env('DB_USERNAME', 'sa'),
+			'password' => env('DB_PASSWORD', 'sqlpassdemo'),
+			'prefix'   => '',
+		],
 
 Then run the database migration
 
