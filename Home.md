@@ -19,7 +19,7 @@ http://php.net/manual/en/mcrypt.setup.php
 
 Via https
 
-    https://github.com/meet-bhagdev/todo.git
+    https://github.com/meet-bhagdev/myboard.git
 
 ### 3 Install dependencies
 On the project root there is a requirements.pip file. Make sure you install all the required dependencies before running myboard
@@ -50,4 +50,3 @@ Then run the database migration
 
     php artisan serve
 
-[0]: https://github.com/henriquebastos/python-decouple
